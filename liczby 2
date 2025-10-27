@@ -1,0 +1,27 @@
+namespace cosie
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            string imie;
+            int tekst1;
+            double tekst2;
+
+            Console.WriteLine("Witam użytkownika, jak masz na imię?");
+            imie = Console.ReadLine();
+            Console.WriteLine("Witaj " + imie + ", życię miłego dnia");
+
+            Console.WriteLine("wpisz pierwszą liczbę");
+            tekst1 = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("wpisz drugą liczbę");
+            tekst2 = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("wynik dodawanie   " + tekst1 + " + " + tekst2 + " = " + (tekst1 + tekst2));
+            Console.WriteLine("wynik odejmwoania " + tekst1 + " - " + tekst2 + " = " + (tekst1 - tekst2));
+            Console.WriteLine("wynik mnożenia    " + tekst1 + " * " + tekst2 + " = " + (tekst1 * tekst2));
+            Console.WriteLine("wynik dzielenia   " + tekst1 + " / " + tekst2 + " = " + (tekst1 / tekst2));
+        }
+    }
+}
