@@ -1,0 +1,6 @@
+﻿Rozpoczęto kompilację o 11:23...
+1>------ Kompilacja rozpoczęta: Projekt: cosie, Konfiguracja: Debug Any CPU ------
+1>Trwa pomijanie analizatorów, aby przyspieszyć kompilację. Możesz wykonać polecenie „Kompiluj” lub „Kompiluj ponownie”, aby uruchomić analizatory.
+1>cosie -> C:\Users\4576672\source\repos\cosie\cosie\bin\Debug\net8.0\cosie.dll
+========== Kompilacja: sukces — 1, niepowodzenie — 0, aktualne — 0, pominięto — 0 ==========
+========== Kompilacja – ukończono o 11:23. Czas trwania: 00,319 s ==========
